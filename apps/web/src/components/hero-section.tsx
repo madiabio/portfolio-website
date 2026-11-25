@@ -12,7 +12,9 @@ export function HeroSection() {
       </Title>
 
       <Text size="lg" c="dimmed">
-        {`Hello! I am a Software Engineer and final year student of Electrical Engineering and Computer Science (yes, five years long). Luckily, I still enjoy coding, so after getting annoyed with Excel, I decided to make this website to host my LeetCode solve times. It has since evolved into a platform where I can showcase my projects and experience.`}
+        {`Hello! I am a Software Engineer at an early stage health-tech AI startup called VPTech.
+          After getting annoyed with Excel (and switching to Linux), I decided to make this website to host my LeetCode solve times.
+          It has since evolved into a platform where I can showcase my projects and experience.`}
         <br />
         <br />
         You can view my{" "}

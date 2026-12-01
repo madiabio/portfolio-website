@@ -4,7 +4,7 @@ export function HeroSection() {
   return (
     <Stack gap="md">
       <Text c="dimmed" fw={600}>
-        Software Engineer · Electrical Engineering + Computer Science Student
+        Software Engineer · Electrical Engineering + Computer Science Graduate
       </Text>
 
       <Title order={1} size="3.2rem" lh={1.05}>
